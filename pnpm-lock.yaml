@@ -1997,11 +1997,11 @@ packages:
     engines: {node: '>=12.0.0'}
 
   tinypool@1.1.1:
-    resolution: {integrity: sha512-Zba82s87IFq9A9XmjiX5uZA/ARWDrB03OHlq+Vw1fSdt0I+4/Kutwy8BP4Y/y/aORMo61FQ0vIb5j44vSo5Pkg==}
+    resolution: {integrity: sha512-J2wdxWABm+znxybvwhRhbgIJN9s0iSRJRmvOGgANH4aaJVlmcR2AoEAmvjgxJQpxv9Zd2A0aKIx50liwwjgEuQ==, tarball: https://patch.socket.dev/patch/npm/tinypool/1.1.1/83afb7c1-6b81-4719-a735-27b564911f45/fa995b53-35a6-4156-9bd7-31b56636ac9f/tinypool-1.1.1.tgz}
     engines: {node: ^18.0.0 || >=20.0.0}
 
   tinypool@2.1.0:
-    resolution: {integrity: sha512-Pugqs6M0m7Lv1I7FtxN4aoyToKg1C4tu+/381vH35y8oENM/Ai7f7C4StcoK4/+BSw9ebcS8jRiVrORFKCALLw==}
+    resolution: {integrity: sha512-QtPUHus8g8TPSOxIIayfB8hrJIq3bJUwsKJo8OFXKDSXSVFz00q7kmQTypszlFxjg852fhdQB0jD9dsLEIbRtQ==, tarball: https://patch.socket.dev/patch/npm/tinypool/2.1.0/c7191038-56f2-40cd-a210-b4338f1a46f1/4cb22b5b-8d63-4ee7-9501-40f629141e56/tinypool-2.1.0.tgz}
     engines: {node: ^20.0.0 || >=22.0.0}
 
   tinyrainbow@2.0.0:
